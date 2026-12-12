@@ -13,7 +13,7 @@ import os
 import re
 import sys
 
-ALLOWED_TOP = {"README.md", "sao-chep-vao-thu-muc-cua-toi.ipynb", "leanbot-basic", "digital-twin", "synapse-city"}
+ALLOWED_TOP = {"README.md", "sao-chep-vao-thu-muc-cua-toi.ipynb", "leanbot-basic", "digital-twin", "synapse-city", "swrp10"}
 DEV_ONLY = {".git", ".github", "tools", ".gitattributes", ".gitignore", "CHANGELOG.md"}   # not published (export-ignore)
 MAX_FILE = 10 * 1024 * 1024
 MAX_TOTAL = 100 * 1024 * 1024
